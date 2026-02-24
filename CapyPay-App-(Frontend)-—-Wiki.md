@@ -1,5 +1,3 @@
-# CapyPay App (Frontend) — Wiki
-
 Bienvenido/a a la Wiki del **frontend** de CapyPay.
 
 ## ¿Qué es este repositorio?
